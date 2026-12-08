@@ -1,68 +1,68 @@
 <p align="center">
-    <img src="/logo.png" height="100" alt="Halo logo: a white ring on black">
-    <h3 align="center">Halo</h3>
+    <img src="/logo.png" height="100" alt="Helo logo: a white ring on black">
+    <h3 align="center">Helo</h3>
 </p>
 
 <p align="center">
   Frontier-Lab Training for Everyone
 </p>
 
-<!-- Temporary, for the Halo Competition. After the winners are announced on Dec 18, remove this banner, the
-     "Halo Competition" sections here and in CONTRIBUTING.md, the competition rule in CLAUDE.md, and each line
-     that grep -rn "Halo Competition" .github finds, with the lines its comment names. Keep the Latest updates
-     entry but drop its #halo-competition link, or the docs link check fails. -->
+<!-- Temporary, for the Helo Competition. After the winners are announced on Dec 18, remove this banner, the
+     "Helo Competition" sections here and in CONTRIBUTING.md, the competition rule in CLAUDE.md, and each line
+     that grep -rn "Helo Competition" .github finds, with the lines its comment names. Keep the Latest updates
+     entry but drop its #Helo-competition link, or the docs link check fails. -->
 <p align="center">
-  <a href="https://whitecircle.com/halo/competition"><strong>Halo Competition, Dec 1–10 · $400k in prizes</strong></a>
+  <a href="https://whitecircle.com/Helo/competition"><strong>Helo Competition, Dec 1–10 · $400k in prizes</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://whitecircle.com/research/halo"><strong>Blog post</strong></a> ·
-  <a href="https://whitecircle.com/halo/docs"><strong>Docs</strong></a> ·
-  <a href="https://pypi.org/project/whitehalo/"><strong>PyPI (<code>whitehalo</code>)</strong></a> ·
+  <a href="https://whitecircle.com/research/Helo"><strong>Blog post</strong></a> ·
+  <a href="https://whitecircle.com/Helo/docs"><strong>Docs</strong></a> ·
+  <a href="https://pypi.org/project/whiteHelo/"><strong>PyPI (<code>whiteHelo</code>)</strong></a> ·
   <a href="examples/"><strong>Examples</strong></a> ·
-  <a href="https://whitecircle.com/halo/docs/performance"><strong>Benchmarks</strong></a>
+  <a href="https://whitecircle.com/Helo/docs/performance"><strong>Benchmarks</strong></a>
 </p>
 
 <br/>
 
-## What is Halo
+## What is Helo
 
-Halo is an open-source framework built by [White Circle](https://whitecircle.com) for training large language and multimodal models. It supports pre-training, SFT, preference optimization, fully asynchronous multi-turn RL, and much more.
+Helo is an open-source framework built by [White Circle](https://whitecircle.com) for training large language and multimodal models. It supports pre-training, SFT, preference optimization, fully asynchronous multi-turn RL, and much more.
 
 The same codebase runs on one GPU or across multiple nodes, with expert, context, tensor, expert-tensor and pipeline parallelism (EP, CP, TP, ETP, PP), FSDP2, fused kernels, BF16 training, and distributed rollouts.
 
-Halo trains Hugging Face models directly. Checkpoints still load with `from_pretrained`, and the EP layer a MoE family adds is under 90 lines for every family but Muse Spark, at 92, and GPT-OSS, at 168 ([Model Integration Cost](human-docs/model-integration-cost.md)).
+Helo trains Hugging Face models directly. Checkpoints still load with `from_pretrained`, and the EP layer a MoE family adds is under 90 lines for every family but Muse Spark, at 92, and GPT-OSS, at 168 ([Model Integration Cost](human-docs/model-integration-cost.md)).
 
-On 8× B300, Halo 1.2.0 trains Qwen3.6-35B-A3B on packed 64k and 128k rows at 1.10–1.12× Megatron Bridge, 1.47× TRL 1.17.1 and 1.9–2.0× NeMo AutoModel 0.7.0, and Qwen3.5-122B-A10B at 1.50× TRL and 1.7–1.9× NeMo; it trails a tuned Megatron by 11.5% on dense Qwen3.5-9B at 64k ([Benchmarks](#benchmarks)). It runs 1.11–2.07× as fast as Halo 1.1.0 on the twelve shapes benchmarked against it.
+On 8× B300, Helo 1.2.0 trains Qwen3.6-35B-A3B on packed 64k and 128k rows at 1.10–1.12× Megatron Bridge, 1.47× TRL 1.17.1 and 1.9–2.0× NeMo AutoModel 0.7.0, and Qwen3.5-122B-A10B at 1.50× TRL and 1.7–1.9× NeMo; it trails a tuned Megatron by 11.5% on dense Qwen3.5-9B at 64k ([Benchmarks](#benchmarks)). It runs 1.11–2.07× as fast as Helo 1.1.0 on the twelve shapes benchmarked against it.
 
 `Pre- & Post-Training` · `EP / CP / TP / ETP / PP` ·
 `Multi-Node` · `Verifiable & Multi-Turn RL` · `FA4 + Liger + Grouped GEMM` · `Full BF16`
 
 </br>
 
-## Halo Competition
+## Helo Competition
 
-The Halo Competition runs Dec 1–10. There are tracks for making Halo faster on a model family and for post-training one on a task you pick, and best-use tracks from the partners and White Circle. The prizes are $400k ($250k of it in cash) and $5M in compute and API credits from OpenAI, Mistral, Nebius, Modal, Lovable and others ([details](https://whitecircle.com/halo/competition)).
+The Helo Competition runs Dec 1–10. There are tracks for making Helo faster on a model family and for post-training one on a task you pick, and best-use tracks from the partners and White Circle. The prizes are $400k ($250k of it in cash) and $5M in compute and API credits from OpenAI, Mistral, Nebius, Modal, Lovable and others ([details](https://whitecircle.com/Helo/competition)).
 
-Participants work from the [`competition`](https://github.com/whitecircle/halo/tree/competition) branch, not from `main`. Its `competition/` folder holds the setup script, the submission manifest and the rules a coding agent follows there, and its README is the participant's starting page. Set up once:
+Participants work from the [`competition`](https://github.com/whitecircle/Helo/tree/competition) branch, not from `main`. Its `competition/` folder holds the setup script, the submission manifest and the rules a coding agent follows there, and its README is the participant's starting page. Set up once:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/whitecircle/halo/competition/competition/setup.sh -o setup.sh
+curl -fsSL https://raw.githubusercontent.com/whitecircle/Helo/competition/competition/setup.sh -o setup.sh
 bash setup.sh
 ```
 
-The script forks Halo, creates your private copy and checks out a work branch that starts from `competition`. Every branch you submit from has to descend from it.
+The script forks Helo, creates your private copy and checks out a work branch that starts from `competition`. Every branch you submit from has to descend from it.
 
-[CONTRIBUTING.md](CONTRIBUTING.md#halo-competition) says where Halo bugs and competition questions go
+[CONTRIBUTING.md](CONTRIBUTING.md#Helo-competition) says where Helo bugs and competition questions go
 during the competition.
 
 </br>
 
-## Why Halo
+## Why Helo
 
 - Trainers subclass Hugging Face or TRL trainers, and checkpoints stay standard SafeTensors.
 
-- Halo adds parallelism to the model you already have. EP wraps the MoE blocks, CP wraps attention, and TP and ETP shard weights in place. No second, distributed copy of the model code exists.
+- Helo adds parallelism to the model you already have. EP wraps the MoE blocks, CP wraps attention, and TP and ETP shard weights in place. No second, distributed copy of the model code exists.
 
 - The distributed stack is built on PyTorch. FSDP2, DTensor, and DeviceMesh provide the primitives, and DeepEP handles the all-to-all communication for Expert Parallelism.
 
@@ -72,7 +72,7 @@ during the competition.
 
 - SFT can train a release's MTP head. The multi-token-prediction head that ships for speculative decoding trains beside a fine-tune or over a frozen trunk ([MTP heads](agent-docs/optimization/mtp-heads.md)).
 
-- Performance optimizations are integrated. Halo includes DeepEP V2, FlashAttention 4, Liger, Grouped GEMM, padding-free and tree packing, AdamWBF16, and kernels for GLM-5 Next, with fallbacks for Blackwell, Hopper, and older GPUs.
+- Performance optimizations are integrated. Helo includes DeepEP V2, FlashAttention 4, Liger, Grouped GEMM, padding-free and tree packing, AdamWBF16, and kernels for GLM-5 Next, with fallbacks for Blackwell, Hopper, and older GPUs.
 
 - RL is asynchronous, with training and rollout serving in separate processes. Multi-turn environment rollouts run as Ray actors against vLLM or SGLang servers, and the trainer pushes updated weights to them over native NCCL. The training side stays plain Transformers, with no Megatron backend or veRL dependency. See [Async GRPO with Environments](human-docs/training-methods/async-grpo-environments.md).
 
@@ -83,59 +83,59 @@ during the competition.
 <!-- Newest first, a few lines per entry. The details of a release belong in its release notes. -->
 
 Only the highlights are here. Each release's full notes, with its breaking changes and upgrade steps, are on
-[GitHub Releases](https://github.com/whitecircle/halo/releases).
+[GitHub Releases](https://github.com/whitecircle/Helo/releases).
 
-- **2026-12-04 — Muse Glimmer and Muse Spark.** Halo trains Meta's Muse models: Muse Glimmer 30B, a dense vision
+- **2026-12-04 — Muse Glimmer and Muse Spark.** Helo trains Meta's Muse models: Muse Glimmer 30B, a dense vision
   and text model, under FSDP2, TP2, CP2 and PP, and Muse Spark Open with LoRA on its text attention, at EP8 from its
   bf16 release and at EP4 from its NVFP4 release ([Muse Glimmer](agent-docs/models/muse-glimmer.md),
   [Muse Spark](agent-docs/models/muse-spark.md)).
-- **2026-12-01 — Halo 1.3.0.** Faster GRPO at scale: a synchronous step on Qwen3.5-35B-A3B over two 8× B300 nodes
+- **2026-12-01 — Helo 1.3.0.** Faster GRPO at scale: a synchronous step on Qwen3.5-35B-A3B over two 8× B300 nodes
   takes 0.137 s per 1k response tokens against Miles v0.1.3's 0.176
   ([GRPO against Miles](agent-docs/optimization/throughput-benchmarks.md#grpo-against-miles),
-  [release notes](https://github.com/whitecircle/halo/releases/tag/v1.3.0)).
+  [release notes](https://github.com/whitecircle/Helo/releases/tag/v1.3.0)).
   - **Inkling 2:** LoRA over the released NVFP4/MXFP8 experts, which stay frozen, with each adapter version served
-    to vLLM in environmental GRPO, and Inkling-2-Mini, the first looped model Halo trains, on one GPU.
+    to vLLM in environmental GRPO, and Inkling-2-Mini, the first looped model Helo trains, on one GPU.
   - **RL:** rollouts without reasoning, MaxRL advantages, score centering, FP8-weight rollouts and White Circle
     policies as a reward.
-  - **Also:** the [`whitehalo`](human-docs/whitehalo.md) launcher on PyPI, chunked distillation losses, a native
+  - **Also:** the [`whiteHelo`](human-docs/whiteHelo.md) launcher on PyPI, chunked distillation losses, a native
     DeepGEMM backend for low-precision MoE experts, pre-training on datatrove token folders and Transformers 5.24.1.
-- **2026-11-24 — Halo Competition.** Dec 1–10, with $400k in prizes ($250k in cash) and $5M in compute and API credits
-  ([Halo Competition](#halo-competition)).
-- **2026-11-04 — Halo 1.2.0.** Training steps are 1.11× to 2.07× faster than in 1.1.0 on all twelve shapes
+- **2026-11-24 — Helo Competition.** Dec 1–10, with $400k in prizes ($250k in cash) and $5M in compute and API credits
+  ([Helo Competition](#Helo-competition)).
+- **2026-11-04 — Helo 1.2.0.** Training steps are 1.11× to 2.07× faster than in 1.1.0 on all twelve shapes
   benchmarked against it. It also adds pipeline parallelism, tree packing, MTP head training and three model
   families ([benchmarks](human-docs/performance.md),
-  [release notes](https://github.com/whitecircle/halo/releases/tag/v1.2.0)).
-- **2026-10-11 — Halo 1.1.0.** Faster MoE training, exact resume and more reliable async RL
-  ([release notes](https://github.com/whitecircle/halo/releases/tag/v1.1.0)).
-- **2026-08-20 — Halo 1.0.0.** First public release: EP / CP / TP / ETP on native HuggingFace models, 15 MoE
+  [release notes](https://github.com/whitecircle/Helo/releases/tag/v1.2.0)).
+- **2026-10-11 — Helo 1.1.0.** Faster MoE training, exact resume and more reliable async RL
+  ([release notes](https://github.com/whitecircle/Helo/releases/tag/v1.1.0)).
+- **2026-08-20 — Helo 1.0.0.** First public release: EP / CP / TP / ETP on native HuggingFace models, 15 MoE
   families and pre-training through multi-turn RL with vLLM or SGLang rollouts
-  ([release notes](https://github.com/whitecircle/halo/releases/tag/v1.0.0)).
+  ([release notes](https://github.com/whitecircle/Helo/releases/tag/v1.0.0)).
 
 </br>
 
 ## Quick start
 
 ### Installation
-Halo ships as separate Docker images for Blackwell and Hopper, with PyTorch, Flash Attention, and
+Helo ships as separate Docker images for Blackwell and Hopper, with PyTorch, Flash Attention, and
 DeepEP V2 built in. The fastest way to pull the matching image and launch from your host (Docker
 or rootless Podman, zero `torch` or kernel builds on the host) is the lightweight
-[`whitehalo`](human-docs/whitehalo.md) PyPI launcher and Python SDK:
+[`whiteHelo`](human-docs/whiteHelo.md) PyPI launcher and Python SDK:
 
 ```bash
-pip install whitehalo
-whitehalo doctor    # checks Docker/Podman, NVIDIA driver, GPU arch, toolkit/CDI, disk
-whitehalo setup     # pulls and retags the matching Blackwell or Hopper image
-whitehalo launch sft examples/sft/qwen3/qwen3-4b-ultrachat-lora.yaml
+pip install whiteHelo
+whiteHelo doctor    # checks Docker/Podman, NVIDIA driver, GPU arch, toolkit/CDI, disk
+whiteHelo setup     # pulls and retags the matching Blackwell or Hopper image
+whiteHelo launch sft examples/sft/qwen3/qwen3-4b-ultrachat-lora.yaml
 ```
 
 Or pull the images directly from Amazon ECR Public anonymously, with no account:
 
 ```bash
 # B200/B300: FA4 + FA2 + DeepEP
-docker pull public.ecr.aws/whitecircle/halo:blackwell
+docker pull public.ecr.aws/whitecircle/Helo:blackwell
 
 # H100/H200: FA2 + FA3 + DeepEP
-docker pull public.ecr.aws/whitecircle/halo:hopper
+docker pull public.ecr.aws/whitecircle/Helo:hopper
 ```
 
 Versioned tags (`:blackwell-1.3.0`, `:hopper-1.3.0`) pin the release. There is no `latest` tag, since
@@ -161,30 +161,30 @@ The commands below run inside a container started from the image, so the host ne
 
 There are two CLIs — which one you call depends on where you are running:
 
-- **`halo`** is baked **inside the Halo container** (where PyTorch, FlashAttention, and DeepEP live). It selects `python`, `torchrun`, or `accelerate launch` and runs the training script directly.
-- **`whitehalo`** (`pip install whitehalo`, CLI + Python SDK) runs on your **host** with zero `torch` or CUDA install on the host. On a host, `whitehalo launch` wraps Docker or rootless Podman with GPU, `--shm-size`, `--ulimit`, and scratch mounts and delegates to `halo launch` inside the container; inside a Halo container it runs `halo launch` directly. In any other container, such as a Modal or Hugging Face Jobs sandbox built from another image, it needs a Docker or Podman daemon it can reach. See [`whitehalo` docs](human-docs/whitehalo.md).
+- **`Helo`** is baked **inside the Helo container** (where PyTorch, FlashAttention, and DeepEP live). It selects `python`, `torchrun`, or `accelerate launch` and runs the training script directly.
+- **`whiteHelo`** (`pip install whiteHelo`, CLI + Python SDK) runs on your **host** with zero `torch` or CUDA install on the host. On a host, `whiteHelo launch` wraps Docker or rootless Podman with GPU, `--shm-size`, `--ulimit`, and scratch mounts and delegates to `Helo launch` inside the container; inside a Helo container it runs `Helo launch` directly. In any other container, such as a Modal or Hugging Face Jobs sandbox built from another image, it needs a Docker or Podman daemon it can reach. See [`whiteHelo` docs](human-docs/whiteHelo.md).
 
-Inside a Halo container, `halo launch` takes a training method and a YAML config:
+Inside a Helo container, `Helo launch` takes a training method and a YAML config:
 
 ```bash
 # SFT + LoRA (fits into a single GPU)
-halo launch sft examples/sft/qwen3/qwen3-4b-ultrachat-lora.yaml
+Helo launch sft examples/sft/qwen3/qwen3-4b-ultrachat-lora.yaml
 
 # SFT + Expert Parallelism (MoE, 8 GPUs → torchrun)
-halo launch sft examples/sft/qwen3_5/qwen3.5-35b-a3b-ultrachat-ep.yaml -n 8
+Helo launch sft examples/sft/qwen3_5/qwen3.5-35b-a3b-ultrachat-ep.yaml -n 8
 
 # FSDP-2 + Accelerate
-halo launch sft examples/sft/qwen3/qwen3-4b-ultrachat.yaml \
+Helo launch sft examples/sft/qwen3/qwen3-4b-ultrachat.yaml \
     -a launcher-configs/accelerate/fsdp2_gradop_config.yaml -n 8
 
 # all training methods (sft, preference/smpo, grpo/online, grpo/environmental, ...)
-halo launch --list
+Helo launch --list
 ```
 
-From the host (or Python), run the same jobs through `whitehalo`:
+From the host (or Python), run the same jobs through `whiteHelo`:
 
 ```python
-import whitehalo as wh
+import whiteHelo as wh
 
 wh.sft(
     wh.example("examples/sft/qwen3_5/qwen3.5-35b-a3b-ultrachat-ep.yaml"),
@@ -193,12 +193,12 @@ wh.sft(
 )
 ```
 
-`halo` selects `python`, `torchrun`, or `accelerate launch` based on the arguments, and `--dry_run`
+`Helo` selects `python`, `torchrun`, or `accelerate launch` based on the arguments, and `--dry_run`
 prints the command instead of running it. Options after the config that are not the launcher's own are
 passed to the trainer and override the YAML config:
 
 ```bash
-halo launch sft examples/sft/qwen3_5/qwen3.5-35b-a3b-ultrachat-ep.yaml \
+Helo launch sft examples/sft/qwen3_5/qwen3.5-35b-a3b-ultrachat-ep.yaml \
     -n 8 \
     --expert_parallel_size=8 \
     --learning_rate=1e-5 \
@@ -207,14 +207,14 @@ halo launch sft examples/sft/qwen3_5/qwen3.5-35b-a3b-ultrachat-ep.yaml \
 
 ### Other tools
 
-Checkpoint, inference, data, and environment utilities use `halo run`:
+Checkpoint, inference, data, and environment utilities use `Helo run`:
 
 ```bash
-halo run merge-ep-shards --input_dir <ep-checkpoint-dir> --output_dir <merged-dir>
-halo run quantize-to-lowp --input_dir <bf16-model-dir> --output_dir <nvfp4-out-dir> --format nvfp4
+Helo run merge-ep-shards --input_dir <ep-checkpoint-dir> --output_dir <merged-dir>
+Helo run quantize-to-lowp --input_dir <bf16-model-dir> --output_dir <nvfp4-out-dir> --format nvfp4
 
 # all tools (merge-*, quantize-to-lowp, inference/reward-model/score, eval-env, …)
-halo run --list
+Helo run --list
 ```
 
 The underlying scripts can also be run directly:
@@ -243,7 +243,7 @@ and [making figures](skills/visuals).
 We keep two versions of the docs, depending on whether or not you're AI:
 
 - **[`human-docs/`](human-docs/README.md)**: shorter, task-oriented guides for installing, configuring,
-  and running Halo.
+  and running Helo.
 - **[`agent-docs/`](agent-docs/README.md)**: the full technical reference, written for coding agents,
   covering model integrations, parallelism, optimization internals, infrastructure, and troubleshooting.
 
@@ -253,8 +253,8 @@ The full reference is also perfectly readable if you're human and want the detai
 [Installation](human-docs/installation.md) ·
 [Quickstart](human-docs/quickstart.md) ·
 [Choosing a Method](human-docs/choosing-a-method.md) ·
-[The halo CLI](human-docs/cli.md) ·
-[whitehalo PyPI Launcher & SDK](human-docs/whitehalo.md) ·
+[The Helo CLI](human-docs/cli.md) ·
+[whiteHelo PyPI Launcher & SDK](human-docs/whiteHelo.md) ·
 [Writing a Config](human-docs/configuration.md) ·
 [Datasets](human-docs/data.md) ·
 [Training Methods](human-docs/training-methods/README.md) ·
@@ -281,7 +281,7 @@ A map of the repository:
 
 | Path | What's inside |
 |---|---|
-| **`halo/`** | Trainers, parallelism, optimizers, kernels, collators, and callbacks |
+| **`Helo/`** | Trainers, parallelism, optimizers, kernels, collators, and callbacks |
 | **`scripts/`** | Training entry points, inference, data-prep, and checkpoint tools |
 | **`examples/`** | Ready-to-run YAML configs, grouped by method and model |
 | **`launcher-configs/`** | Accelerate, SkyPilot, and Nomad launch configs |
@@ -292,7 +292,7 @@ A map of the repository:
 | **`Dockerfile` · `Makefile`** | Image builds, tests, and training commands |
 | **`AGENTS.md`** | Contributor and agent instructions |
 
-A typical run picks a config from `examples/` and launches it inside the Docker image with `halo launch <method> <config>` (or `python scripts/training/<method>.py <config>`).
+A typical run picks a config from `examples/` and launches it inside the Docker image with `Helo launch <method> <config>` (or `python scripts/training/<method>.py <config>`).
 
 </br>
 
@@ -307,7 +307,7 @@ of the steady rate).
 Full-parameter SFT on UltraChat 200k packed into rows of exactly 64k or 128k tokens with documents isolated, the same rows
 for every framework. Each cell is tok/s/GPU (peak GiB); † is an nvidia-smi peak, which reads higher than the others.
 
-| Model, tokens per row | Halo 1.2.0 | Megatron Bridge | TRL 1.17.1 | NeMo AutoModel 0.7.0 |
+| Model, tokens per row | Helo 1.2.0 | Megatron Bridge | TRL 1.17.1 | NeMo AutoModel 0.7.0 |
 |---|---:|---:|---:|---:|
 | Qwen3.5-9B, 64k | 17,206 (54.3) | **19,431** (245.5†) | 14,735 (56.0) | 10,360 (99.3) |
 | Qwen3.5-9B, 128k | 17,093 (82.1) | **17,348** (241.1†) | 14,601 (86.8) | 9,451 (166.4) |
@@ -318,33 +318,33 @@ for every framework. Each cell is tok/s/GPU (peak GiB); † is an nvidia-smi pea
 
 Megatron Bridge is a 0.7.0 release-candidate commit with Megatron Core 0.20.0. How to read the table:
 
-- Optimizer regimes differ: Halo trains bf16 parameters with stochastic rounding, TRL and NeMo bf16 parameters with bf16 Adam
+- Optimizer regimes differ: Helo trains bf16 parameters with stochastic rounding, TRL and NeMo bf16 parameters with bf16 Adam
   state, Megatron fp32 main parameters (fp16 master on the 122B).
 - Megatron's peaks are nvidia-smi samples; the others are torch allocated peaks. Do not compare them directly.
-- Each Halo row is the median of 3 runs of a chosen setup; the others are single runs of their best layouts.
+- Each Helo row is the median of 3 runs of a chosen setup; the others are single runs of their best layouts.
 
 Rates per parallelism layout, the 16k and 4k tables, and the other conditions: [Throughput Benchmarks](agent-docs/optimization/throughput-benchmarks.md#full-parameter-sft-framework-comparison);
-the TRL side: [Halo vs stock TRL](agent-docs/optimization/halo-vs-stock-trl.md).
+the TRL side: [Helo vs stock TRL](agent-docs/optimization/Helo-vs-stock-trl.md).
 
 ### GRPO against Miles
 
 GRPO on Qwen3.5-35B-A3B (GSM8K, 32 prompts × 8 samples, one 8× B300 node training and one serving SGLang
-rollouts, same prompts on both sides): on-policy, Halo takes 0.137 s per 1k response tokens against Miles v0.1.3's 0.176, 22% less,
+rollouts, same prompts on both sides): on-policy, Helo takes 0.137 s per 1k response tokens against Miles v0.1.3's 0.176, 22% less,
 with a 14.0 s step against 18.6 s and 63 against 109 GiB on the trainer node. With rollouts overlapped it takes 0.102
 against 0.111, 8% less. Layouts and conditions:
 [GRPO against Miles](agent-docs/optimization/throughput-benchmarks.md#grpo-against-miles).
 
-### Halo 1.2.0 against 1.1.0
+### Helo 1.2.0 against 1.1.0
 
 | Result | Configuration |
 |---|---|
-| **1.11–2.07× Halo 1.1.0** | Twelve SFT shapes, none slower: TP2 1.82×, EP4+ETP2 2.07×, EP 1.12–1.29×, CP2 1.15×, FSDP2 1.11×. Qwen3-8B, gpt-oss-20b and Qwen3.5-35B-A3B at batch 1, gradient checkpointing (GC) on. |
+| **1.11–2.07× Helo 1.1.0** | Twelve SFT shapes, none slower: TP2 1.82×, EP4+ETP2 2.07×, EP 1.12–1.29×, CP2 1.15×, FSDP2 1.11×. Qwen3-8B, gpt-oss-20b and Qwen3.5-35B-A3B at batch 1, gradient checkpointing (GC) on. |
 | **2.2–2.7× on GLM-5.3-Flash LoRA** | EP8, real text: 2,840 vs 1,282 at 8k, 2,390 vs 893 at 16,384. Same peak memory. The baseline is 1.2.0 without the two new kernels. |
 | **1.65–2.3× on GLM-5.3-Flash full fine-tune** | Two 8-GPU machines: EP16 1,504 vs 913, PP2 + EP8 2,423 vs about 1,060. EP8 with DP runs out of memory. |
 | **PP across two machines** | gpt-oss-20b PP2 + EP8 at 8k: 15,715, 15.9% below EP8 with DP. Qwen3-8B PP2 at 4k: 17,608, 4.0% below DP16. Qwen3.5-35B-A3B PP2 + EP8 reaches 0.97× EP8 with DP, at 126.7 GiB on the first stage and 62.7 on the last, against 148.7 (GC off, packed rows of 8k). |
 | **13.8× DP16 on plain TCP sockets** | Machines forced onto plain TCP sockets: Qwen3-8B PP2 holds 15,414 while DP16 falls to 1,117. |
 
-### Kernels and memory (Halo 1.1.0 or earlier)
+### Kernels and memory (Helo 1.1.0 or earlier)
 
 No later release has rerun these rows.
 
@@ -353,7 +353,7 @@ No later release has rerun these rows.
 | **28,700 tok/s/GPU** | gpt-oss-20b, dense EP1, 4k, batch 4, GC off: ~230k tok/s across 8 GPUs. |
 | **16,447 tok/s/GPU** | Qwen3.5-35B-A3B, 4k, batch 4, EP2, SDPA. |
 | **25–76 GiB/GPU at 16k tokens** | EP8+CP8, one 16k row over 8 GPUs: 24.6 GiB at 7,149 tok/s/GPU. Dense EP1, 4 × 4k per GPU: 75.8 GiB at 23,590 tok/s/GPU. |
-| **256k context** | gpt-oss-20b, dense EP1 ZeRO-3 with fused linear cross-entropy: 5,728 tok/s/GPU at 112 GiB (measured on Halo 1.0.0). |
+| **256k context** | gpt-oss-20b, dense EP1 ZeRO-3 with fused linear cross-entropy: 5,728 tok/s/GPU at 112 GiB (measured on Helo 1.0.0). |
 | **2.45× Grouped GEMM** | Qwen3-30B-A3B, 2× B300, EP2, 8k, batch 4, GC on; 4.10× at batch 1. |
 | **3.6–3.9× FA4 kernel throughput** | FA4 vs FA2 on the isolated kernel (B2×S8192, head_dim 128); up to 2.3× end-to-end on dense Qwen3-4B at 32k (1× B300). |
 
@@ -390,10 +390,10 @@ links, against layouts that send attention or experts across machines, and for m
 EP8 on one machine. On one machine it gained only with EP, where gpt-oss-20b at PP2 + EP4 ran 9.2% above
 EP8 (8k rows, GC off, one run each). PP does not support LoRA yet.
 
-Pass them directly to `torchrun`, or after the config with `halo launch`:
+Pass them directly to `torchrun`, or after the config with `Helo launch`:
 
 ```bash
-halo launch sft config.yaml -n 8 --expert_parallel_size=8
+Helo launch sft config.yaml -n 8 --expert_parallel_size=8
 ```
 
 Multi-node runs support shared (NFS/Lustre) and node-local filesystems.
@@ -410,11 +410,11 @@ Built in. Most apply by default where supported; QAT, the Muon and FlashAdamW op
   CE/SwiGLU/RMSNorm (Qwen3 MoE, GLM-4.7-Flash, GPT-OSS, Gemma 4, Nemotron-H, Inkling 2 and Muse Spark take torch's fused RMSNorm instead),
   fused GLU kernels, and Grouped GEMM for MoE expert compute.
 
-- **Family kernels.** GLM-5 Next's DSA attention on Blackwell (`HALO_DSA_MATMUL`) and the hyper-connections of
-  GLM-5 Next and DeepSeek-V4 (`HALO_HC_KERNELS`) run on dedicated kernels
+- **Family kernels.** GLM-5 Next's DSA attention on Blackwell (`Helo_DSA_MATMUL`) and the hyper-connections of
+  GLM-5 Next and DeepSeek-V4 (`Helo_HC_KERNELS`) run on dedicated kernels
   ([GLM-5 Next](agent-docs/models/glm5-next.md), [hyper-connection kernels](agent-docs/optimization/hyper-connection-kernels.md)).
-  So do Qwen3.8-Flash-Next's block-sparse attention (`HALO_QSA_KERNEL`) and gated residuals
-  (`HALO_GATED_RESIDUAL_KERNELS`), both on by default
+  So do Qwen3.8-Flash-Next's block-sparse attention (`Helo_QSA_KERNEL`) and gated residuals
+  (`Helo_GATED_RESIDUAL_KERNELS`), both on by default
   ([kernel defaults](agent-docs/models/qwen4_exp.md#kernel-defaults)). Inkling 2's attention runs on compiled
   FlexAttention, and each frozen NVFP4 or MXFP8 expert bank dequantizes in one Triton kernel
   ([Inkling 2](agent-docs/models/inkling2.md#measured)).
@@ -431,7 +431,7 @@ Built in. Most apply by default where supported; QAT, the Muon and FlashAdamW op
 - **Memory and PEFT.** Padding-free packing with `cu_seq_lens`, SFT tree packing, LoRA, and QLoRA. The
   [Qwen3-4B QLoRA example](examples/sft/qwen3/qwen3-4b-ultrachat-qlora.yaml) peaks at 7.9 GiB (batch 1, 4k)
   and Qwen3-8B at 32k at 20.9 GiB with the fused loss ([PEFT](agent-docs/optimization/peft.md)). Single-GPU
-  LoRA/QLoRA also runs on Ampere and Ada cards from `halo:blackwell`, but that path is not validated.
+  LoRA/QLoRA also runs on Ampere and Ada cards from `Helo:blackwell`, but that path is not validated.
 
 - **Checkpoints.** Large gathered checkpoints are automatically sharded, with tools for merging per-rank
   EP shards, per-node PP saves and PEFT adapters back into a standard HuggingFace checkpoint
@@ -445,7 +445,7 @@ Built in. Most apply by default where supported; QAT, the Muon and FlashAdamW op
 
 ## Built with AI
 
-We use GPT and Claude extensively while developing Halo, through
+We use GPT and Claude extensively while developing Helo, through
 [PI-Agent](https://github.com/earendil-works/pi),
 [Claude Code](https://github.com/anthropics/claude-code), and
 [Codex](https://github.com/openai/codex). 
@@ -460,14 +460,14 @@ the code they submit. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Acknowledgments
 
-Halo builds on a lot of great open-source work, in particular:
+Helo builds on a lot of great open-source work, in particular:
 
 - **[Hugging Face](https://huggingface.co)**: Transformers, TRL, Accelerate, Datasets, and PEFT.
 - **[Liger Kernel](https://github.com/linkedin/Liger-Kernel)**: fused cross-entropy, SwiGLU, and RMSNorm.
 - **[FlashAdamW](https://github.com/databricks/flashoptim)** by Databricks AI Research: memory-efficient
   AdamW with quantized optimizer states and compact master weights.
 - **[DeepEP](https://github.com/deepseek-ai/DeepEP)** and **[DeepGEMM](https://github.com/deepseek-ai/DeepGEMM)**
-  by DeepSeek-AI: expert communication and grouped GEMM. Halo's aux-loss-free router balancing also
+  by DeepSeek-AI: expert communication and grouped GEMM. Helo's aux-loss-free router balancing also
   follows the approach introduced with DeepSeek-V3.
 - **[Flash Attention](https://github.com/Dao-AILab/flash-attention)** by Tri Dao and contributors:
   FA2, FA3, and FA4.
@@ -483,20 +483,20 @@ DeepEP is built from upstream at a pinned commit in the training image and keeps
 the build pins, Flash Attention's included, live in the [`Dockerfile`](Dockerfile).
 See [`pyproject.toml`](pyproject.toml) for the full dependency set.
 
-Halo is built and maintained by **[White Circle](https://whitecircle.com)**.
+Helo is built and maintained by **[White Circle](https://whitecircle.com)**.
 
 </br>
 
 ## License
 
-Halo is released under the **Halo License**: the Apache License 2.0
+Helo is released under the **Helo License**: the Apache License 2.0
 ([`APACHE-2.0.txt`](APACHE-2.0.txt)) as modified by the Supplemental Terms in [`LICENSE`](LICENSE).
 Copyright © 2026 White Circle, PBC.
 
 In plain terms: free to use, modify, self-host, and to train your own models and ship them in your
-own products, at any scale. The one commercial condition is offering Halo's training functionality
+own products, at any scale. The one commercial condition is offering Helo's training functionality
 to third parties as a service: that's free up to US \$20M in such revenue over any 12 months, and
-above that requires a commercial agreement with White Circle. Models trained with Halo by anyone
-over \$20M in annual revenue must carry a "Trained with Halo" credit.
+above that requires a commercial agreement with White Circle. Models trained with Helo by anyone
+over \$20M in annual revenue must carry a "Trained with Helo" credit.
 
-Questions or commercial licensing: [halo@whitecircle.ai](mailto:halo@whitecircle.ai).
+Questions or commercial licensing: [Helo@whitecircle.ai](mailto:Helo@whitecircle.ai).
